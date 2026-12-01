@@ -1,0 +1,3 @@
+Warning: line 3: duplicate label X; keeping first definition
+PASS: key pressed, exactly 48 x 20 pixels at row 38
+PASS: key released, screen clear

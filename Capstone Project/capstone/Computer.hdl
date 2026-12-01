@@ -1,0 +1,7 @@
+CHIP Computer {
+ IN reset;
+ PARTS:
+ ROM32K(address=pc,out=instruction);
+ CPU(inM=memory,instruction=instruction,reset=reset,outM=value,writeM=write,addressM=address,pc=pc);
+ Memory(in=value,load=write,address=address,out=memory);
+}
